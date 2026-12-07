@@ -1,0 +1,5 @@
+id,name,abv_lower,abv_upper,unit,method,status
+C01,黄酒,10,20,%vol,发酵,常见示意待核
+C02,白酒,38,60,%vol,蒸馏,常见示意待核
+C03,啤酒,3,6,%vol,发酵,常见示意待核
+C04,葡萄酒,8,15,%vol,发酵,常见示意待核

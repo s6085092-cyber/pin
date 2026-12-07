@@ -1,0 +1,5 @@
+id,type,lower,upper,lower_inclusive,upper_inclusive,unit,representative,source_id,status
+T01,干型,0,15,true,true,g/L,元红酒,S01,待核
+T02,半干型,15.1,40,true,true,g/L,加饭酒,S01,待核
+T03,半甜型,40.1,100,true,true,g/L,善酿酒,S01,待核
+T04,甜型,100,,false,,g/L,香雪酒,S01,待核
