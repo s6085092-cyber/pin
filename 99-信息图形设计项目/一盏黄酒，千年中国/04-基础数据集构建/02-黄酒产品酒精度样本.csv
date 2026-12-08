@@ -1,0 +1,11 @@
+product_id,brand,product_name,alcohol_pct,alcohol_operator,alcohol_unit,wine_type,aging_year,net_content_ml,region,source_id,source_title,source_url,source_year,verification_status,notes
+ALC001,会稽山,纯正三年,15,>=,%vol,半干型,3,500,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示≥15度；数值字段为下限不是实测值；访问页面未标明发布日期
+ALC002,会稽山,纯正五年,14,>=,%vol,半干型,5,500,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示≥14度；另有350ml规格，样本统一选500ml
+ALC003,会稽山,纯正十年,14,>=,%vol,半干型,10,600,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示≥14度
+ALC004,会稽山,1743黄酒,13,=,%vol,半干型,,500,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示13度；375ml和500ml规格，样本选500ml
+ALC005,会稽山,1743原浆鲜黄酒,13,=,%vol,半干型,,375,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示13度
+ALC006,会稽山,干纯18黄酒,18,=,%vol,干型,,700,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示18度
+ALC007,会稽山,金国色,11,=,%vol,半甜型,,500,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示11度
+ALC008,会稽山,银国色,9,=,%vol,半甜型,,500,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示9度
+ALC009,会稽山,红国色,10,=,%vol,半干型,,500,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示10度
+ALC010,会稽山,臻世御品十年,14,>=,%vol,半干型,10,2500,浙江省绍兴市,SRC007,会稽山官方产品中心-品牌产品资料,https://www.kuaijishanwine.com/?page_id=4504,,已核验-品牌官方页面,官方标示≥14度
