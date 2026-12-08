@@ -1,0 +1,135 @@
+{
+  "schema_version": "VSCF-warehouse-1.0",
+  "task_type": "visual_style_cloning",
+  "metadata": {
+    "style_id": "",
+    "style_name": "",
+    "source_images": [],
+    "source_rights_status": "unknown",
+    "extraction_mode": "single_image",
+    "application_mode": "balanced_cloning",
+    "confidence": "medium"
+  },
+  "format": {
+    "aspect_ratio": "",
+    "orientation": "",
+    "resolution": "",
+    "carrier_type": ""
+  },
+  "style_identity": {
+    "medium_or_process": "",
+    "cultural_or_artistic_reference": "",
+    "aesthetic_position": "",
+    "style_boundary": "",
+    "distinctive_anomaly": ""
+  },
+  "color_system": {
+    "dominant_colors": [],
+    "secondary_colors": [],
+    "accent_colors": [],
+    "relative_color_proportions": "",
+    "value_and_saturation": "",
+    "highlight_shadow_hue_shift": "",
+    "forbidden_colors": []
+  },
+  "lighting_system": {
+    "light_source": "",
+    "direction": "",
+    "hardness": "",
+    "contrast_ratio_description": "",
+    "ambient_reflection": "",
+    "atmosphere": ""
+  },
+  "composition_system": {
+    "layout_logic": "",
+    "subject_position": "",
+    "negative_space": "",
+    "visual_path": "",
+    "perspective_and_depth": "",
+    "grid_or_alignment": ""
+  },
+  "scale_system": {
+    "subject_environment_relation": "",
+    "foreground_midground_background": "",
+    "scale_exaggeration": "",
+    "measurement_status": "qualitative_observation"
+  },
+  "painting_language": {
+    "stroke_or_line_quality": "",
+    "shape_simplification": "",
+    "rendering_method": "",
+    "unfinished_or_handmade_features": "",
+    "avoid": []
+  },
+  "edge_system": {
+    "hard_edges": "",
+    "soft_edges": "",
+    "lost_edges": "",
+    "focal_edge_priority": ""
+  },
+  "finish_system": {
+    "focal_finish": "",
+    "secondary_finish": "",
+    "background_finish": "",
+    "detail_distribution": "",
+    "measurement_status": "qualitative_observation"
+  },
+  "information_density_system": {
+    "high_density_zones": [],
+    "low_density_zones": [],
+    "density_rhythm": "",
+    "legibility_constraints": ""
+  },
+  "material_system": {
+    "base_surface": "",
+    "grain_or_noise": "",
+    "print_or_brush_texture": "",
+    "material_translation_rule": ""
+  },
+  "subject_system": {
+    "shape_language": "",
+    "material_treatment": "",
+    "color_treatment": "",
+    "pose_or_motion": "",
+    "environment_integration": ""
+  },
+  "anchor_system": {
+    "primary_anchor": "",
+    "secondary_anchor": "",
+    "tertiary_detail": "",
+    "attention_sequence": ""
+  },
+  "tension_system": {
+    "scale_tension": "",
+    "color_tension": "",
+    "motion_tension": "",
+    "real_abstract_tension": "",
+    "density_tension": "",
+    "edge_tension": ""
+  },
+  "transfer": {
+    "fixed_style_genes": [],
+    "supporting_style_genes": [],
+    "carrier_variables": [],
+    "content_blacklist": [],
+    "target_subject": "",
+    "color_projection": "",
+    "material_translation": "",
+    "density_and_layout_reflow": "",
+    "focal_point_reassignment": ""
+  },
+  "content_and_data_constraints": {
+    "verbatim_text_required": [],
+    "data_values_locked": true,
+    "chart_geometry_locked": true,
+    "source_citations_required": true,
+    "unverified_content_to_avoid": []
+  },
+  "negative_prompt": [],
+  "validation": {
+    "must_preserve": [],
+    "must_not_copy_from_reference": [],
+    "review_items": [],
+    "known_uncertainties": []
+  }
+}
