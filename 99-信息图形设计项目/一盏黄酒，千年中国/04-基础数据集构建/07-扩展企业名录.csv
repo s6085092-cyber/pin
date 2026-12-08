@@ -1,0 +1,10 @@
+enterprise_id,enterprise_name,brand_or_product_brand,province,city,enterprise_relation,official_or_authoritative_source,source_url,source_year,verification_status,notes
+E01,会稽山绍兴酒股份有限公司,会稽山/兰亭/爽酒,浙江省,绍兴市,独立上市公司,会稽山官方产品中心,https://www.kuaijishanwine.com/?page_id=4504,,已核验-企业官网,品牌及产品页直接披露酒体类型酒精度酒龄和口感
+E02,浙江古越龙山绍兴酒股份有限公司,古越龙山/女儿红/状元红/沈永和/鉴湖,浙江省,绍兴市,独立上市公司,古越龙山官方产品展示,https://www.shaoxingwine.com.cn/home/product/detail/id/59.html,,已核验-企业官网,多个品牌归属同一企业集团统计时企业只计1家
+E03,浙江省粮油食品进出口股份有限公司,塔牌,浙江省,绍兴市,企业产品品牌,塔牌官方产品中心,https://www.zjcof.com.cn/product/info/24.html,,已核验-企业官网,产品页披露总糖范围酒精度规格等
+E04,山东即墨黄酒厂有限公司,即墨老酒/即墨花雕,山东省,青岛市,独立生产企业,即墨老酒官方商城,https://www.jmlj.com.cn/products_list.html,,已核验-企业官网,产品系列包括焦香型清爽型气泡黄酒和花雕；排除白酒与非黄酒配制酒
+E05,上海金枫酒业股份有限公司,石库门/和酒/金色年华/白塔/惠泉,上海市,上海市,上市公司集团,金枫酒业2024年度可持续发展报告,https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-03-29/600616_20250329_C0Q1.pdf,,已核验-上交所披露,品牌矩阵已核验；具体产品酒精度优先用企业标签或政府抽检资料
+E06,北京忠和房县生物食品有限公司,忠和,湖北省,十堰市房县,独立生产企业,忠和黄酒官方产品中心,https://www.zhonghehuangjiu.com/,,已核验-企业官网,传统黄酒和本草黄酒；非黄酒品类不纳入
+E07,江苏张家港酿酒有限公司,沙洲优黄,江苏省,苏州市张家港市,独立生产企业,张家港市农业农村局产品介绍,https://www.zjg.gov.cn/zjgszwz/npzs/202411/3636575e3a954ce9a720005f490e1672.shtml,2024,已核验-政府网站,政府资料确认企业和品牌；产品酒精度可由市监抽检补充
+E08,福建惠泽龙酒业股份有限公司,惠泽龙,福建省,宁德市屏南县,独立生产企业,惠泽龙官方网站,https://www.hzlwine.com/,,已核验-企业官网,红曲黄酒为核心；产品参数需按单品标签或政府抽检逐项核对
+E09,乌毡帽酒业有限公司,乌毡帽,浙江省,湖州市安吉县,独立生产企业/品牌公司,乌毡帽酒业官方网站,https://www.zjwine.com/,,已核验-企业官网,虽与会稽山品牌体系存在关联，本表按生产企业法人口径单独记录；合并集团统计时需去重
