@@ -1,0 +1,7 @@
+source_id,source_title,publisher_or_origin,publication_year,source_url,data_scope,reliability_level,usage_note
+PUB001,中酒协披露2023年多项酒业数据：产品销售收入同比增长9.3%,商务部酒类流通监测统计与管理网站转载中国经营报，报道引述中国酒业协会,2024,https://jljcscyxs.mofcom.gov.cn/efile/html/yjbg/2024/3/1711437584739419.html,2023年黄酒企业数量、产量、销售收入、利润,行业协会数据经官方平台转载,明确标记为协会统计口径
+PUB002,2025中国黄酒产业中期研究报告,毕马威中国研究院/中国酒业协会黄酒分会,2025,https://assets.kpmg.com/content/dam/kpmgsites/cn/pdf/zh/2025/11/mid-term-report-on-china-s-yellow-wine-industry-2025.pdf,2024产业规模、2023-2025上市公司经营、2025H1市场调研、消费者画像、消费场景、价格、品牌认知,行业协会撰写、专业机构联合发布,调查样本量未在摘录图表中完整披露；消费者调查不是全国普查
+PUB003,酒类生产许可审查细则（白酒、葡萄酒及果酒、啤酒、黄酒）,国家市场监督管理总局,2023,https://www.samr.gov.cn/spscs/tzgg/art/2023/art_c7f0624fa4fe46daa509549b5ba85ab3.html,黄酒原料范围、生产流程、检验项目、酒精度范围,政府部门规范文件,工艺规范数据，不是行业产量数据
+PUB004,GB/T 13662-2018 黄酒,国家市场监督管理总局/国家标准化管理委员会,2018,https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6087AD6AC018BA858B6EFE0953197037,黄酒分类、理化指标、质量要求,现行国家标准,标准阈值与单品实测值严格区分
+PUB005,绍兴黄酒地理标志与非遗信息汇总,地理标志保护产品信息整理平台,2000,https://www.dlbzw.com/index/index/landdetail?id=355,绍兴黄酒产区、地理标志、非遗年份,二级整理资料,用于线索与初步结构，最终应以原始公告/国家非遗名录复核
+PUB006,海关统计数据查询指南,中国海关/海关统计在线查询系统,2024,https://chinacustoms.gmcmonline.com/202405/c/19717.shtml,可按商品、贸易伙伴、贸易方式、收发货人注册地查询进出口统计,海关统计系统入口说明,黄酒海关商品编码需进一步核实，未核编码前不填入具体进出口值
