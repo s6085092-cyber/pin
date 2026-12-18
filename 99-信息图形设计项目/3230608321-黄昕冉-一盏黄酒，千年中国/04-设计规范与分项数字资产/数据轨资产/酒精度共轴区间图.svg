@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="790 725 275 460"><g id="abv-common-axis">
+<rect x="795" y="730" width="266" height="32" rx="4" fill="#A8502F" stroke="none" stroke-width="1.2"/>
+<text x="928.0" y="753" font-family="Noto Serif CJK SC,serif" font-size="20" font-weight="bold" fill="#FFF4DA" text-anchor="middle">企业酒精度对比 %vol</text>
+<text x="807" y="784" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">实线：精确标示；虚线：≥下限标示</text>
+<text x="807" y="801" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">下限标示范围不代表实际酒精度区间</text>
+<path d="M880 826L880 1147" stroke="#E8D2AC" stroke-width="1" fill="none"/>
+<text x="880" y="821" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">8</text>
+<path d="M936 826L936 1147" stroke="#E8D2AC" stroke-width="1" fill="none"/>
+<text x="936" y="821" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">12</text>
+<path d="M992 826L992 1147" stroke="#E8D2AC" stroke-width="1" fill="none"/>
+<text x="992" y="821" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">16</text>
+<path d="M1048 826L1048 1147" stroke="#E8D2AC" stroke-width="1" fill="none"/>
+<text x="1048" y="821" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">20</text>
+<text x="802" y="850" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="bold" fill="#482719" text-anchor="start">会稽山</text>
+<text x="802" y="868" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">n=16</text>
+<path d="M894 850L1020 850" stroke="#482719" stroke-width="2" fill="none"/>
+<circle cx="894" cy="850" r="3" fill="#482719" stroke="none" stroke-width="1.6"/>
+<circle cx="1020" cy="850" r="3" fill="#482719" stroke="none" stroke-width="1.6"/>
+<path d="M964 869L1048 869" stroke="#CF8B2B" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+<circle cx="964" cy="869" r="3" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<circle cx="1048" cy="869" r="3" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="802" y="911" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="bold" fill="#482719" text-anchor="start">古越龙山</text>
+<text x="802" y="929" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">n=12</text>
+<path d="M964 930L999.0 930" stroke="#CF8B2B" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+<circle cx="964" cy="930" r="3" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<circle cx="999.0" cy="930" r="3" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="802" y="972" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="bold" fill="#482719" text-anchor="start">塔牌</text>
+<text x="802" y="990" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">n=6</text>
+<path d="M936 972L992 972" stroke="#482719" stroke-width="2" fill="none"/>
+<circle cx="936" cy="972" r="3" fill="#482719" stroke="none" stroke-width="1.6"/>
+<circle cx="992" cy="972" r="3" fill="#482719" stroke="none" stroke-width="1.6"/>
+<path d="M964 991L992 991" stroke="#CF8B2B" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+<circle cx="964" cy="991" r="3" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<circle cx="992" cy="991" r="3" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="802" y="1033" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="bold" fill="#482719" text-anchor="start">即墨老酒</text>
+<text x="802" y="1051" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">n=4</text>
+<path d="M929.0 1033L929.0 1033" stroke="#482719" stroke-width="2" fill="none"/>
+<circle cx="929.0" cy="1033" r="3" fill="#482719" stroke="none" stroke-width="1.6"/>
+<circle cx="929.0" cy="1033" r="3" fill="#482719" stroke="none" stroke-width="1.6"/>
+<text x="802" y="1094" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="bold" fill="#482719" text-anchor="start">沙洲优黄</text>
+<text x="802" y="1112" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">n=5</text>
+<path d="M887.0 1094L936 1094" stroke="#482719" stroke-width="2" fill="none"/>
+<circle cx="887.0" cy="1094" r="3" fill="#482719" stroke="none" stroke-width="1.6"/>
+<circle cx="936" cy="1094" r="3" fill="#482719" stroke="none" stroke-width="1.6"/>
+<text x="807" y="1174" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">会稽山企业样本含兰亭品牌4款</text>
+</g></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="790 345 275 370"><g id="sweetness-data">
+<rect x="795" y="349" width="266" height="32" rx="4" fill="#A8502F" stroke="none" stroke-width="1.2"/>
+<text x="928.0" y="372" font-family="Noto Serif CJK SC,serif" font-size="20" font-weight="bold" fill="#FFF4DA" text-anchor="middle">酒品甜度分类</text>
+<text x="807" y="405" font-family="Noto Serif CJK SC,serif" font-size="17" font-weight="bold" fill="#482719" text-anchor="start">干型</text>
+<text x="1048" y="405" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="normal" fill="#482719" text-anchor="end">≤15.0 g/L</text>
+<rect x="807" y="417" width="201" height="13" rx="0" fill="#E8D2AC" stroke="none" stroke-width="1.2"/>
+<rect x="807" y="417" width="21.157894736842106" height="13" rx="0" fill="#CF8B2B" stroke="none" stroke-width="1.2"/>
+<text x="1048" y="428" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#A8502F" text-anchor="end">2款</text>
+<text x="807" y="469" font-family="Noto Serif CJK SC,serif" font-size="17" font-weight="bold" fill="#482719" text-anchor="start">半干型</text>
+<text x="1048" y="469" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="normal" fill="#482719" text-anchor="end">15.1–40.0 g/L</text>
+<rect x="807" y="481" width="201" height="13" rx="0" fill="#E8D2AC" stroke="none" stroke-width="1.2"/>
+<rect x="807" y="481" width="201.0" height="13" rx="0" fill="#CF8B2B" stroke="none" stroke-width="1.2"/>
+<text x="1048" y="492" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#A8502F" text-anchor="end">19款</text>
+<text x="807" y="533" font-family="Noto Serif CJK SC,serif" font-size="17" font-weight="bold" fill="#482719" text-anchor="start">半甜型</text>
+<text x="1048" y="533" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="normal" fill="#482719" text-anchor="end">40.1–100.0 g/L</text>
+<rect x="807" y="545" width="201" height="13" rx="0" fill="#E8D2AC" stroke="none" stroke-width="1.2"/>
+<rect x="807" y="545" width="42.31578947368421" height="13" rx="0" fill="#CF8B2B" stroke="none" stroke-width="1.2"/>
+<text x="1048" y="556" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#A8502F" text-anchor="end">4款</text>
+<text x="807" y="597" font-family="Noto Serif CJK SC,serif" font-size="17" font-weight="bold" fill="#482719" text-anchor="start">甜型</text>
+<text x="1048" y="597" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="normal" fill="#482719" text-anchor="end">&gt;100.0 g/L</text>
+<rect x="807" y="609" width="201" height="13" rx="0" fill="#E8D2AC" stroke="none" stroke-width="1.2"/>
+<rect x="807" y="609" width="21.157894736842106" height="13" rx="0" fill="#CF8B2B" stroke="none" stroke-width="1.2"/>
+<text x="1048" y="620" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#A8502F" text-anchor="end">2款</text>
+<text x="807" y="661" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="normal" fill="#482719" text-anchor="start">清爽型 1款（风格标签）</text>
+<text x="807" y="683" font-family="Noto Serif CJK SC,serif" font-size="14" font-weight="normal" fill="#482719" text-anchor="start">未标注 15款</text>
+<text x="807" y="707" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="start">GB/T 13662—2018；非实测</text>
+</g></svg>

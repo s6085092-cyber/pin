@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 15 1086 155"><g id="history-timeline">
+<rect x="25" y="25" width="1036" height="32" rx="4" fill="#A8502F" stroke="none" stroke-width="1.2"/>
+<text x="543.0" y="48" font-family="Noto Serif CJK SC,serif" font-size="20" font-weight="bold" fill="#FFF4DA" text-anchor="middle">中国黄酒历史发展节点</text>
+<path d="M70 111L1010 111" stroke="#A8502F" stroke-width="2" fill="none"/>
+<circle cx="70.0" cy="111" r="5" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="70.0" y="99" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#482719" text-anchor="middle">约9000年前</text>
+<text x="70.0" y="136" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">贾湖早期酿酒证据</text>
+<circle cx="204.28571428571428" cy="111" r="5" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="204.28571428571428" y="99" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#482719" text-anchor="middle">先秦</text>
+<text x="204.28571428571428" y="136" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">曲蘖并用</text>
+<circle cx="338.57142857142856" cy="111" r="5" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="338.57142857142856" y="99" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#482719" text-anchor="middle">西汉</text>
+<text x="338.57142857142856" y="136" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">麦曲发展</text>
+<circle cx="472.85714285714283" cy="111" r="5" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="472.85714285714283" y="99" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#482719" text-anchor="middle">东汉末</text>
+<text x="472.85714285714283" y="136" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">九酝法</text>
+<circle cx="607.1428571428571" cy="111" r="5" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="607.1428571428571" y="99" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#482719" text-anchor="middle">魏晋南北朝</text>
+<text x="607.1428571428571" y="136" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">《齐民要术》</text>
+<circle cx="741.4285714285714" cy="111" r="5" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="741.4285714285714" y="99" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#482719" text-anchor="middle">唐宋以后</text>
+<text x="741.4285714285714" y="136" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">过滤技术</text>
+<circle cx="875.7142857142857" cy="111" r="5" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="875.7142857142857" y="99" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#482719" text-anchor="middle">明清</text>
+<text x="875.7142857142857" y="136" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">工艺成熟</text>
+<circle cx="1010.0" cy="111" r="5" fill="#CF8B2B" stroke="none" stroke-width="1.6"/>
+<text x="1010.0" y="99" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="bold" fill="#482719" text-anchor="middle">2006</text>
+<text x="1010.0" y="136" font-family="Noto Serif CJK SC,serif" font-size="12" font-weight="normal" fill="#482719" text-anchor="middle">绍兴黄酒酿制技艺非遗</text>
+<text x="30" y="159" font-family="Noto Serif CJK SC,serif" font-size="13" font-weight="normal" fill="#482719" text-anchor="start">贾湖为早期谷物酿酒证据，非现代黄酒定义；历史节点按顺序示意。</text>
+</g></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 345 240 460"><g id="regional-materials">
+<rect x="25" y="349" width="231" height="451" rx="5" fill="none" stroke="#E8D2AC" stroke-width="1.2"/>
+<rect x="25" y="349" width="231" height="32" rx="4" fill="#355666" stroke="none" stroke-width="1.2"/>
+<text x="140.5" y="372" font-family="Noto Serif CJK SC,serif" font-size="20" font-weight="bold" fill="#FFF4DA" text-anchor="middle">地域原料</text>
+<text x="38" y="403" font-family="Noto Serif CJK SC,serif" font-size="20" font-weight="bold" fill="#A8502F" text-anchor="start">绍兴</text>
+<text x="38" y="430" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="normal" fill="#482719" text-anchor="start">糯米 · 麦曲</text>
+<text x="38" y="453" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="normal" fill="#482719" text-anchor="start">鉴湖水</text>
+<path d="M38 468L241 468" stroke="#E8D2AC" stroke-width="1" fill="none"/>
+<text x="38" y="498" font-family="Noto Serif CJK SC,serif" font-size="20" font-weight="bold" fill="#A8502F" text-anchor="start">即墨</text>
+<text x="38" y="525" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="normal" fill="#482719" text-anchor="start">黍米 · 麦曲</text>
+<text x="38" y="548" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="normal" fill="#482719" text-anchor="start">崂山水系</text>
+<path d="M38 563L241 563" stroke="#E8D2AC" stroke-width="1" fill="none"/>
+<text x="38" y="593" font-family="Noto Serif CJK SC,serif" font-size="20" font-weight="bold" fill="#A8502F" text-anchor="start">房县</text>
+<text x="38" y="620" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="normal" fill="#482719" text-anchor="start">糯米 · 小曲</text>
+<text x="38" y="643" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="normal" fill="#482719" text-anchor="start">泉水或地下水</text>
+<path d="M38 658L241 658" stroke="#E8D2AC" stroke-width="1" fill="none"/>
+<text x="38" y="688" font-family="Noto Serif CJK SC,serif" font-size="20" font-weight="bold" fill="#A8502F" text-anchor="start">屏南</text>
+<text x="38" y="715" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="normal" fill="#482719" text-anchor="start">高山稻米、糯米 · 红曲</text>
+<text x="38" y="738" font-family="Noto Serif CJK SC,serif" font-size="15" font-weight="normal" fill="#482719" text-anchor="start">山涧泉水</text>
+<path d="M38 753L241 753" stroke="#E8D2AC" stroke-width="1" fill="none"/>
+</g></svg>
